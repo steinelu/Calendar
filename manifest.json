@@ -3,7 +3,7 @@
     "name": "SteineLu-Calendar",
     "short_name": "Calendar",
     "description": "A small and simple Calendar webapp",
-    "start_url": "/Calendar",
+    "start_url": "./index.html",
     "background_color": "#2f3d58",
     "theme_color": "#2f3d58",
     "orientation": "natural",
@@ -13,6 +13,21 @@
             "src": "favicon.png",
             "sizes": "144x144",
             "type": "image/png"
+        }
+    ],
+    "shortcuts":[
+        {
+            "name": "SteineLu-Calendar Settings",
+            "short_name": "Settings",
+            "description": "Opens the settings to the Calendar",
+            "url":"./settings.html",
+            "icons": [
+                {
+                    "src":"favicon.png",
+                    "type": "image/png",
+                    "sizes": "144x144"
+                }
+            ]
         }
     ]
 }
